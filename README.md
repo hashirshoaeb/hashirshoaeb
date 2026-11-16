@@ -1,63 +1,29 @@
+# Hashir Shoaib
 
-## 👋 Hi there, I'm Hashir!  
-🚀 Flutter Specialist | 🌱 Full-Stack Developer | 🎯 Problem Solver  
+I build Flutter apps and teach Flutter at **[Hacking with Flutter](https://hackingwithflutter.com)**, a free, open-source path from Dart fundamentals to full-stack apps.
 
+**[Start learning →](https://hackingwithflutter.com)**
 
-### 🌟 About Me
-- 🏢 Currently building **[Hacking with Flutter](https://hackingwithflutter.com)**.  
-- 💻 Specializing in **Flutter, Next.js, and scalable systems**.  
-- 🌍 Open to freelance projects and collaboration on innovative apps.  
+### The curriculum
 
+Learn one language. Become full-stack.
 
-### 🛠 Tech Stack
-![Flutter](https://img.shields.io/badge/-Flutter-blue?style=flat&logo=flutter)
-![Next.js](https://img.shields.io/badge/-Next.js-black?style=flat&logo=next.js)
-![Node.js](https://img.shields.io/badge/-Node.js-green?style=flat&logo=node.js)
+1. [Learn Dart Fundamentals](https://hackingwithflutter.com/learn-dart)
+2. [Object Oriented Programming](https://hackingwithflutter.com/oop)
+3. [SOLID Principles](https://hackingwithflutter.com/solid)
+4. [100 Days of Flutter](https://hackingwithflutter.com/100) (in progress)
 
+### Open source
 
-### 🚀 Featured Projects
+- **go_router**: [full paths in the logged route tree](https://github.com/flutter/packages/pull/6714) and [`StatefulShellRoute` support in `debugLogDiagnostics`](https://github.com/flutter/packages/pull/4177), both merged into `flutter/packages`.
+- **Flutter**: proposed [`--web-define-from-file`](https://github.com/flutter/flutter/issues/190288) for the Flutter tool.
+- **Shorebird**: improved the [Welcome and Quick Start pages](https://github.com/shorebirdtech/docs/pull/546) of the docs.
+- **[Starbook](https://github.com/hashirshoaeb/star_book)**: a mood-tracking diary built with Flutter. 150+ stars.
+- **[QuranTalk](https://github.com/qurantalk)**: an emotional well-being app guided by the Quran, built with Flutter.
+- **[Home](https://github.com/hashirshoaeb/home)**: a portfolio website template. 1.4k stars.
 
+### Elsewhere
 
-<table>
-  <tr>
-    <td align="">
-      <h4><a href="https://github.com/hashirshoaeb/star_book">Starbook</a></h4>
-      <p>A digital diary and mood tracking app to keep track of your mood and productivity.</p>
-    </td>
-    <td align="">
-      <h4><a href="https://github.com/qurantalk">QuranTalk</a></h4>
-      <p>An emotional well-being and mental health app guided by the Quran.</p>
-    </td>
-    <td align="">
-      <h4><a href="https://topmate.io/hashirshoaeb/1361164">Motivation | Age counter</a></h4>
-      <p>A minimal screensaver for macOS that shows your real-time age down to the second.</p>
-    </td>
-  </tr>
-  <tr>
-    <td align="">
-      <h4><a href="https://github.com/hashirshoaeb/home">Home</a></h4>
-      <p>Portfolio website template to showcase projects and achievements.</p>
-    </td>
-    <td align="">
-      <h4><a href="https://github.com/hashirshoaeb/portfolio">Portfolio</a></h4>
-      <p>A static website template for freelancers and indie developers.</p>
-    </td>
-    <td></td>
-  </tr>
-</table>
+[hashirshoaeb.com](https://hashirshoaeb.com) · [X](https://x.com/hashirshoaeb) · [LinkedIn](https://linkedin.com/in/hashirshoaeb)
 
-
-### 🌐 Let’s Connect!  
-[![Portfolio](https://img.shields.io/badge/-Portfolio-brightgreen)](https://hashirshoaeb.github.io)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue)](https://linkedin.com/in/hashirshoaeb)
-[![Twitter](https://img.shields.io/badge/-Twitter-black)](https://twitter.com/hashirshoaeb) 
-
-
-### Support my work
-
-⭐️ If you find my projects useful, consider giving them a star! Your support means a lot. ☕️ If you'd like to support further, you can buy me a book to fuel my learning journey!
-
-<div>
-  <a href="https://www.buymeacoffee.com/hashirshoaeb"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a book&emoji=📖&slug=hashirshoaeb&button_colour=5F7FFF&font_colour=ffffff&font_family=Cookie&outline_colour=000000&coffee_colour=FFDD00" /></a>
-</div>
-<br/> 
+<sub>Open to freelance Flutter projects. Reach me through any of the links above.</sub>
