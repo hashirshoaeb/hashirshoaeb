@@ -1,5 +1,5 @@
 <!-- The images in assets/ are generated from the Hacking with Flutter design system. Rebuild them rather than editing the SVGs by hand. -->
-<img src="assets/banner.svg" alt="Hashir Shoaib, Lahore, Pakistan. I build Flutter apps, contribute to the ecosystem, and teach what I learn." width="100%">
+<img src="assets/banner.svg" alt="Hashir Shoaib. I build Flutter apps, contribute to the ecosystem, and teach what I learn." width="100%">
 
 These days I'm building **[Hacking with Flutter](https://hackingwithflutter.com)**, a free, open-source path from Dart fundamentals to full-stack apps. **[Start learning →](https://hackingwithflutter.com)**
 
